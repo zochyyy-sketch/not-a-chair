@@ -1,0 +1,24 @@
+Not a Chair: work by others inside this page
+
+Three.js 0.188.0
+  Copyright (c) 2010-2026 three.js authors. MIT License. Text: three.txt
+  https://threejs.org
+
+Rapier 0.21.0 (@dimforge/rapier3d-compat, JavaScript and WebAssembly)
+  By Dimforge. Apache License 2.0. Text: rapier-apache-2.0.txt. Used unchanged.
+  https://rapier.rs
+
+meshoptimizer decoder (comes with Three.js)
+  Copyright (c) 2016-2026 Arseny Kapoulkine. MIT License. Text: meshoptimizer.txt
+  https://github.com/zeux/meshoptimizer
+
+Inter (typeface)
+  Copyright 2016 The Inter Project Authors. SIL Open Font License 1.1. Text: inter-ofl-1.1.txt
+  Changed: only the characters this page needs were kept.
+  https://github.com/rsms/inter
+
+3D models: Chair, Wedding cake, Suitcase, Doll's house, Teddy bear, Tortoise, Rocking horse, Television, Garden gnome, Books, Accordion, Cactus, Tuba, Drum, Milk can, Birdcage, One-tier cake, Five-tier cake, Three books, Twelve books, One cheese, Three cheeses, Five cheeses, Big ball, Toadstool, Road cone, Pumpkin, Sleeping cat, Gramophone, Car tyre, Toy camel, Rest of the cake, Top of the cake, Manager, Chick
+  Generated with Hyper3D Rodin by Deemos, https://hyper3d.ai
+  Changed: scaled, reduced and compressed by our code. No endorsement is implied.
+
+Blender was used to make the robots and the room. It is not part of this page.
